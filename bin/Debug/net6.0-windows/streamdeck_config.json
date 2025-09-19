@@ -1,0 +1,56 @@
+[
+  {
+    "Name": "Aplikacja",
+    "Action": "Otw\u00F3rz aplikacj\u0119",
+    "Color": "#0000FF",
+    "Icon": "\uD83D\uDE80"
+  },
+  {
+    "Name": "Muzyka",
+    "Action": "Start / Stop muzyka",
+    "Color": "#00FF00",
+    "Icon": "\uD83C\uDFB5"
+  },
+  {
+    "Name": "Przegl\u0105darka",
+    "Action": "Otw\u00F3rz przegl\u0105dark\u0119",
+    "Color": "#FF0000",
+    "Icon": "\uD83C\uDF10"
+  },
+  {
+    "Name": "Wycisz",
+    "Action": "Wycziszenie mikrofonu",
+    "Color": "#FFFF00",
+    "Icon": "\uD83D\uDD07"
+  },
+  {
+    "Name": "Screenshot",
+    "Action": "Screenshot",
+    "Color": "#800080",
+    "Icon": "\uD83D\uDCF8"
+  },
+  {
+    "Name": "Nagraj",
+    "Action": "Nagrywanie",
+    "Color": "#00FFFF",
+    "Icon": "\uD83D\uDD34"
+  },
+  {
+    "Name": "Discord",
+    "Action": "Otw\u00F3rz Discord",
+    "Color": "#FFA500",
+    "Icon": "\uD83D\uDCAC"
+  },
+  {
+    "Name": "Spotify",
+    "Action": "Otw\u00F3rz Spotify",
+    "Color": "#FFFFFF",
+    "Icon": "\uD83C\uDFA7"
+  },
+  {
+    "Name": "Ustawienia Windows",
+    "Action": "Otw\u00F3rz Ustawienia Windows",
+    "Color": "#FFC0CB",
+    "Icon": "\u2699\uFE0F"
+  }
+]

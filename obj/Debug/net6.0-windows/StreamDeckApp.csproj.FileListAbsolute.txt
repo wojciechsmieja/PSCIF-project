@@ -1,0 +1,53 @@
+C:\Users\hamer\source\repos\StreamDeckApp\bin\Debug\net6.0-windows\StreamDeckApp.exe
+C:\Users\hamer\source\repos\StreamDeckApp\bin\Debug\net6.0-windows\StreamDeckApp.deps.json
+C:\Users\hamer\source\repos\StreamDeckApp\bin\Debug\net6.0-windows\StreamDeckApp.runtimeconfig.json
+C:\Users\hamer\source\repos\StreamDeckApp\bin\Debug\net6.0-windows\StreamDeckApp.dll
+C:\Users\hamer\source\repos\StreamDeckApp\bin\Debug\net6.0-windows\StreamDeckApp.pdb
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\App.baml
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp_MarkupCompile.cache
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp.g.resources
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp.AssemblyInfoInputs.cache
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp.AssemblyInfo.cs
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp.csproj.CoreCompileInputs.cache
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp.dll
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\refint\StreamDeckApp.dll
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp.pdb
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp.genruntimeconfig.cache
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\ref\StreamDeckApp.dll
+C:\Users\hamer\source\repos\StreamDeckApp\obj\Debug\net6.0-windows\StreamDeckApp_MarkupCompile.lref
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\StreamDeckApp.exe
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\StreamDeckApp.deps.json
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\StreamDeckApp.runtimeconfig.json
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\StreamDeckApp.dll
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\StreamDeckApp.pdb
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\App.baml
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp_MarkupCompile.cache
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp_MarkupCompile.lref
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.g.resources
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.AssemblyInfoInputs.cache
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.AssemblyInfo.cs
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.csproj.CoreCompileInputs.cache
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.sourcelink.json
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.dll
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\refint\StreamDeckApp.dll
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.pdb
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.genruntimeconfig.cache
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\ref\StreamDeckApp.dll
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDeckApp.csproj.AssemblyReference.cache
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\System.IO.Ports.dll
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\obj\Debug\net6.0-windows\StreamDe.DBF742CF.Up2Date
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\runtimes\unix\lib\net6.0\System.IO.Ports.dll
+C:\Users\wojci\Desktop\Studia\SEM6\PSCIF\apka OH\streamDeckApplication\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.IO.Ports.dll
